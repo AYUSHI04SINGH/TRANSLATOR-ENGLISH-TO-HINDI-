@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English to Hindi Translator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-language"></i> English to Hindi Translator</h1>
+        <p>Translate English text to Hindi instantly</p>
+    </header>
+
+    <main class="translator-container">
+        <div class="language-selector">
+            <div class="language-box">
+                <i class="fas fa-flag-usa"></i>
+                <span>English</span>
+            </div>
+            <button class="swap-button" id="swapLanguages">
+                <i class="fas fa-exchange-alt"></i>
+            </button>
+            <div class="language-box">
+                <i class="fas fa-flag"></i>
+                <span>Hindi</span>
+            </div>
+        </div>
+
+        <div class="text-area-container">
+            <div class="text-box">
+                <label for="sourceText">Enter English text</label>
+                <textarea id="sourceText" placeholder="Type or paste your English text here..."></textarea>
+                <span class="character-count" id="charCount">0/5000</span>
+            </div>
+
+            <div class="loading" id="loadingIndicator">
+                <div class="spinner"></div>
+                <p>Translating...</p>
+            </div>
+
+            <div class="text-box">
+                <label for="translatedText">Hindi translation</label>
+                <textarea id="translatedText" placeholder="Translation will appear here..." readonly></textarea>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button class="btn btn-primary" id="translateBtn">
+                <i class="fas fa-language"></i> Translate
+            </button>
+            <button class="btn btn-secondary" id="clearBtn">
+                <i class="fas fa-eraser"></i> Clear
+            </button>
+            <button class="btn btn-copy" id="copyBtn">
+                <i class="fas fa-copy"></i> Copy
+            </button>
+        </div>
+
+        <div class="history-section">
+            <div class="history-title">
+                <span>Translation History</span>
+                <button class="clear-history" id="clearHistoryBtn">Clear All</button>
+            </div>
+            <div class="history-list" id="historyList">
+                <p style="color: #888; text-align: center;">No translation history yet</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="notification" id="notification">
+        <i class="fas fa-check-circle"></i>
+        <span id="notificationText">Text copied to clipboard!</span>
+    </div>
+
+    <script src="SCRIPT.JS"> </script>
+</body>
+</html>
